@@ -1,0 +1,29 @@
+# Cabal build artifacts
+dist-newstyle/
+dist/
+
+# Stack build artifacts
+.stack-work/
+
+# Cabal sandbox
+cabal.sandbox.config
+.cabal-sandbox/
+
+# Generated files
+*.hi
+*.o
+*.chi
+*.chs.h
+*.dyn_hi
+*.dyn_o
+*.p_hi
+*.p_o
+*.prof
+
+# Haddock
+*.haddock
+
+# Cabal files
+cabal.project.local
+cabal.project.local~
+.ghc.environment.*

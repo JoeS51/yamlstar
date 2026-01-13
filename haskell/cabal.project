@@ -1,0 +1,8 @@
+packages: .
+
+-- Allow building with newer base versions
+allow-newer: base
+
+-- Extra library directories for libyamlstar
+extra-lib-dirs: ../libyamlstar/lib
+extra-include-dirs: ../libyamlstar/lib
